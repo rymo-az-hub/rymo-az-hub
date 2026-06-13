@@ -1,8 +1,9 @@
 # rymo-az-hub
 
-Azure / Microsoft クラウド基盤を中心に、設計・検証・運用標準化・公開統制を整理しています。
+Azure / Microsoft 系クラウド基盤の設計・検証・運用標準化を整理するプロフィール用ハブです。
 
-主なテーマは、Azure Governance、Azure Policy、RBAC、Bicep、Azure Virtual Desktop、Microsoft Entra ID、Microsoft Intune、AD DS、Microsoft Entra Cloud Sync、CloudOps Runbook です。
+扱う範囲は、Azure Governance / Policy / RBAC / Bicep、Azure Virtual Desktop、Microsoft Entra ID / Intune、AD DS / DNS、Microsoft Entra Cloud Sync、CloudOps Runbook です。
+単体の構築手順ではなく、責任分界、監査性、再実行性、公開時の情報保護まで含めて整理することを重視しています。
 
 ## Featured portfolios
 
@@ -10,6 +11,12 @@ Azure / Microsoft クラウド基盤を中心に、設計・検証・運用標�
 |---|---|---|
 | [azure-platform-governance-portfolio](https://github.com/rymo-az-hub/azure-platform-governance-portfolio/tree/public-review-v1) | Azure Governance / Policy Baseline | Azure Policy、RBAC、Tag、Log、Cost、Bicep、What-If、Validate、Teardown、Evidence |
 | [m365-avd-ad-cloudsync-portfolio](https://github.com/rymo-az-hub/m365-avd-ad-cloudsync-portfolio/tree/public-review-v1) | Microsoft 365 / AVD / AD DS / Cloud Sync | Entra ID、Intune、AVD、AD DS、Cloud Sync、PHS、Sign-in logs、CloudOps Runbook |
+
+## How to read this profile
+
+- Azure基盤統制、Policy、RBAC、Bicep、What-If / Validate の流れは `azure-platform-governance-portfolio` に整理しています。
+- Microsoft 365、AVD、AD DS、Entra Cloud Sync、Intune を組み合わせた運用検証は `m365-avd-ad-cloudsync-portfolio` に整理しています。
+- このリポジトリでは、上記2つへの導線と、クラウド基盤・運用設計・自動化に関する技術軸を簡潔に示します。
 
 ## Portfolio focus
 
