@@ -9,8 +9,8 @@ Azure / Microsoft 系クラウド基盤の設計・検証・運用標準化を�
 
 | Repository | Theme | Focus |
 |---|---|---|
-| [azure-platform-governance-portfolio](https://github.com/rymo-az-hub/azure-platform-governance-portfolio/tree/public-review-v1) | Azure Governance / Policy Baseline | Azure Policy、RBAC、Tag、Log、Cost、Bicep、What-If、Validate、Teardown、Evidence |
-| [m365-avd-ad-cloudsync-portfolio](https://github.com/rymo-az-hub/m365-avd-ad-cloudsync-portfolio/tree/public-review-v1) | Microsoft 365 / AVD / AD DS / Cloud Sync | Entra ID、Intune、AVD、AD DS、Cloud Sync、PHS、Sign-in logs、CloudOps Runbook |
+| [azure-platform-governance-portfolio](https://github.com/rymo-az-hub/azure-platform-governance-portfolio) | Azure Governance / Policy Baseline | Azure Policy、RBAC、Tag、Log、Cost、Bicep、What-If、Validate、Teardown、Evidence |
+| [m365-avd-ad-cloudsync-portfolio](https://github.com/rymo-az-hub/m365-avd-ad-cloudsync-portfolio) | Microsoft 365 / AVD / AD DS / Cloud Sync | Entra ID、Intune、AVD、AD DS、Cloud Sync、PHS、Sign-in logs、CloudOps Runbook |
 
 ## How to read this profile
 
